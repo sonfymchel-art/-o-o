@@ -1,0 +1,6 @@
+{
+  "name": "İsim Şehir",
+  "description": "20 kişiye kadar eşzamanlı destekli ve yerel modlu online İsim Şehir oyunu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
